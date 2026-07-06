@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b23f08d2ae4cba14087c1ed36193d82b, type: 3}
+  m_Name: Enemy_GreatSword
+  m_EditorClassIdentifier: 
+  mBehaviorSource:
+    behaviorName: Behavior
+    behaviorDescription: 
+    mTaskData:
+      types: []
+      parentIndex: 
+      startIndex: 
+      variableStartIndex: 
+      JSONSerialization: '{"EntryTask":{"Type":"BehaviorDesigner.Runtime.Tasks.EntryTask","NodeData":{"Offset":"(498.93866,39.1013336)"},"ID":0,"Name":"Entry","Instant":true},"RootTask":{"Type":"BehaviorDesigner.Runtime.Tasks.Repeater","NodeData":{"Offset":"(-1.06134033,204.815582)"},"ID":1,"Name":"Repeater","Instant":true,"SharedIntcount":{"Type":"BehaviorDesigner.Runtime.SharedInt","Name":null,"Int32mValue":0},"SharedBoolrepeatForever":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":true},"SharedBoolendOnFailure":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":false},"Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Selector","NodeData":{"Offset":"(-1.06141,180.351212)"},"ID":2,"Name":"Selector","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-1801.82129,137.996857)"},"ID":3,"Name":"Avoid","Instant":true,"Disabled":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-191.309891,187.104614)"},"ID":4,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":0,"SingledistMax":5,"BooleandebugLog":false},{"Type":"CheckCurMotionAI","NodeData":{"Offset":"(-1.60321808,186.827087)"},"ID":5,"Name":"Check
+        Cur Motion AI","Instant":true,"Disabled":true,"List`1motionStates":[0]},{"Type":"ChangeMotion","NodeData":{"Offset":"(172.252228,188.163345)"},"ID":6,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":1,"Booleanforce":false,"BooleandebugLog":false}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-1274.583,165.694427)"},"ID":7,"Name":"Avoid","Instant":true,"Disabled":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-164.166809,230)"},"ID":8,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":0,"SingledistMax":5,"BooleandebugLog":false},{"Type":"CheckCurMotionAI","NodeData":{"Offset":"(54.7618256,350.911316)"},"ID":9,"Name":"Check
+        Cur Motion AI","Instant":true,"Disabled":true,"List`1motionStates":[]},{"Type":"ChangeMotion","NodeData":{"Offset":"(236.6666,251.904755)"},"ID":10,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":2,"Booleanforce":false,"BooleandebugLog":false}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-375.5577,177.215363)"},"ID":11,"Name":"Avoid","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-88.3529053,213.4762)"},"ID":12,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":0,"SingledistMax":1.5,"BooleandebugLog":true},{"Type":"ChangeMotion","NodeData":{"Offset":"(120.397079,174.309631)"},"ID":13,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":3,"Booleanforce":false,"BooleandebugLog":true}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-22.728138,498.278351)"},"ID":14,"Name":"Attack","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-148.0503,148.562561)"},"ID":15,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":1.5,"SingledistMax":4.5,"BooleandebugLog":true},{"Type":"ChangeRandomMotion","NodeData":{"Offset":"(99.096344,161.062561)"},"ID":16,"Name":"Change
+        Random Motion","Instant":true,"List`1motions":[4],"SingleattackCooldown":1}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(146.279236,222.414368)"},"ID":17,"Name":"ComeAround","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-23.54057,169.080933)","WatchedFields":["distMax","distMin"]},"ID":18,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":5,"SingledistMax":20,"BooleandebugLog":true},{"Type":"ChangeMotion","NodeData":{"Offset":"(225.648651,116.273643)","WatchedFields":["force"]},"ID":19,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":5,"Booleanforce":false,"BooleandebugLog":true}]},{"Type":"ChangeMotion","NodeData":{"Offset":"(568.7401,128.097717)"},"ID":20,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":6,"Booleanforce":false,"BooleandebugLog":true}]}]}}'
+      fieldSerializationData:
+        typeName: []
+        fieldNameHash: 
+        startIndex: 
+        dataPosition: 
+        unityObjects:
+        - {fileID: 11400000, guid: 0481e88a25105844da7337895734f3d2, type: 2}
+        - {fileID: 11400000, guid: f02b1cfff89e24e4889432c8b37b9687, type: 2}
+        - {fileID: 11400000, guid: f02b1cfff89e24e4889432c8b37b9687, type: 2}
+        - {fileID: 11400000, guid: 5488070b171ed6a44a05c11d5a3c2945, type: 2}
+        - {fileID: 11400000, guid: dcbfaea64ac88b94b8417f9217e6255e, type: 2}
+        - {fileID: 11400000, guid: 71cf76e3340ced341b83dfb09f6e968c, type: 2}
+        - {fileID: 11400000, guid: f175556c96a609f4bb583bbe0447d53f, type: 2}
+        byteData: 
+        byteDataArray: 
+      Version: 1.7.11

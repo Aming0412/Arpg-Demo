@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: AvoidDefault
+  m_EditorClassIdentifier: 
+  talentName: "\u57FA\u7840\u95EA\u907F"
+  description: "\u57FA\u7840\u95EA\u907F\uFF0C\u53EF\u4EE5\u95EA\u5F00\u654C\u4EBA\u7684\u6240\u6709\u653B\u51FB\uFF0C\u62E5\u6709\u65E0\u654C\u5E27"
+  requiredNodes: []
+  motionsToUnlock:
+  - {fileID: 11400000, guid: 906ebf75b693e324c973ce8709563287, type: 2}
+  - {fileID: 11400000, guid: 2c68ab9d69927a74898084f276a1e5eb, type: 2}
+  - {fileID: 11400000, guid: 41035a66a9780e343b064bb704d5141d, type: 2}
+  - {fileID: 11400000, guid: b16687821aaee3543b199f0a0d9582df, type: 2}
+  unlocked: 1
+  isBaseTalent: 1

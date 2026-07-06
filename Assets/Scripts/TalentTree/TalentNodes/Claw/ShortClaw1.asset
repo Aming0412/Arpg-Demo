@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: ShortClaw1
+  m_EditorClassIdentifier: 
+  talentName: "\u77ED\u722A1"
+  description: "\u8FDB\u884C\u4E00\u7CFB\u5217\u77ED\u722A\u8FDE\u51FB"
+  requiredNodes:
+  - {fileID: 11400000, guid: b1afbb40af5196640a6a1f55186a26e9, type: 2}
+  motionsToUnlock:
+  - {fileID: 11400000, guid: c27fe07f016dfe74aa22e093c7213a06, type: 2}
+  - {fileID: 11400000, guid: f901baf997908794b8c3f2c7a28183e0, type: 2}
+  - {fileID: 11400000, guid: 27046ed23e902ae40bac3a9591e47688, type: 2}
+  - {fileID: 11400000, guid: 3eb5fc8b751125c40aa13bc9f0799224, type: 2}
+  - {fileID: 11400000, guid: e889f8ee4b22a724d9bca7128fd194c3, type: 2}
+  unlocked: 0
+  isBaseTalent: 0

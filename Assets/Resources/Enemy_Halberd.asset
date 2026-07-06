@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b23f08d2ae4cba14087c1ed36193d82b, type: 3}
+  m_Name: Enemy_Halberd
+  m_EditorClassIdentifier: 
+  mBehaviorSource:
+    behaviorName: Behavior
+    behaviorDescription: 
+    mTaskData:
+      types: []
+      parentIndex: 
+      startIndex: 
+      variableStartIndex: 
+      JSONSerialization: '{"EntryTask":{"Type":"BehaviorDesigner.Runtime.Tasks.EntryTask","NodeData":{"Offset":"(446.216278,-171.7639)"},"ID":0,"Name":"Entry","Instant":true},"RootTask":{"Type":"BehaviorDesigner.Runtime.Tasks.Repeater","NodeData":{"Offset":"(-3.783722,137.0269)"},"ID":1,"Name":"Repeater","Instant":true,"SharedIntcount":{"Type":"BehaviorDesigner.Runtime.SharedInt","Name":null,"Int32mValue":0},"SharedBoolrepeatForever":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":true},"SharedBoolendOnFailure":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":false},"Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Selector","NodeData":{"Offset":"(-2.831791,159.656479)"},"ID":2,"Name":"Selector","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-503.7615,142.866989)"},"ID":3,"Name":"Avoid","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-134.4535,177.185)"},"ID":4,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":0,"SingledistMax":1.5},{"Type":"ChangeMotion","NodeData":{"Offset":"(69.59166,193.249817)"},"ID":5,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":0,"Booleanforce":false}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-47.7024765,262.5215)"},"ID":6,"Name":"Attack","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-151.991409,160.394531)"},"ID":7,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":1.5,"SingledistMax":4.5},{"Type":"ChangeRandomMotion","NodeData":{"Offset":"(118.278854,214.4486)"},"ID":8,"Name":"Change
+        Random Motion","Instant":true,"List`1motions":[1,2,3,4,5,6],"SingleattackCooldown":3}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(521.0232,415.493042)"},"ID":9,"Name":"ComeAround","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-145.905777,208.81871)"},"ID":10,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":5,"SingledistMax":20},{"Type":"ChangeMotion","NodeData":{"Offset":"(122.38678,269.79425)"},"ID":11,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":7,"Booleanforce":false}]},{"Type":"ChangeMotion","NodeData":{"Offset":"(730.2985,160.009567)"},"ID":12,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":8,"Booleanforce":false}]}]}}'
+      fieldSerializationData:
+        typeName: []
+        fieldNameHash: 
+        startIndex: 
+        dataPosition: 
+        unityObjects:
+        - {fileID: 11400000, guid: 3be4de26f681d404a98366dbab6bc554, type: 2}
+        - {fileID: 11400000, guid: 71fb717c202ccf84085e420fc7e25ca5, type: 2}
+        - {fileID: 11400000, guid: 94c92304caad1b5408110cf2d35a5702, type: 2}
+        - {fileID: 11400000, guid: 3000e471a8e1b254c811b1efe85c6c8c, type: 2}
+        - {fileID: 11400000, guid: 71ba65a6c0118d949a1fd99baffb9500, type: 2}
+        - {fileID: 11400000, guid: b89edbb9170290047a291f642e618668, type: 2}
+        - {fileID: 11400000, guid: cf667c0d4ba84ef4eb2f3685f1e5f6d6, type: 2}
+        - {fileID: 11400000, guid: 6ad31c9f70f76764987c2015997487a0, type: 2}
+        - {fileID: 11400000, guid: b79a168286dda5e468c9543a95dcc6a8, type: 2}
+        byteData: 
+        byteDataArray: 
+      Version: 1.7.11

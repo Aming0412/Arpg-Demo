@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: Parry1
+  m_EditorClassIdentifier: 
+  talentName: "\u504F\u8F6C1"
+  description: "\u7528\u5315\u9996\u62B5\u6321\u654C\u4EBA\u653B\u51FB\uFF0C\u4F7F\u654C\u4EBA\u653B\u51FB\u5931\u6548"
+  requiredNodes: []
+  motionsToUnlock:
+  - {fileID: 11400000, guid: fd35cbdeeaa7dcb44b7e6467c86db2c1, type: 2}
+  - {fileID: 11400000, guid: aac91c9b16b9a2f4b93a0a771f8653e3, type: 2}
+  unlocked: 1
+  isBaseTalent: 1

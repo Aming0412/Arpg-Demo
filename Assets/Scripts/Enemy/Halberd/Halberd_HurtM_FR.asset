@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23ac8ddec150c004cb1370150f4e02cf, type: 3}
+  m_Name: Halberd_HurtM_FR
+  m_EditorClassIdentifier: 
+  animBool: Halberd_HurtM_FR
+  motionType: 7
+  endTime: 0.99
+  fadeTime: 0.1
+  comboEndTime: 0.5
+  avoidEndTime: 0.5
+  priority: 5
+  stopSelf: 1
+  fullProcess: 1
+  keepLookPlayer: 1
+  keepLookEnemy: 0
+  allowRotate: 0
+  ApplyRM: 1
+  effectSettings: []
+  atkBoxSettings: []
+  soundSettings:
+  - name: 
+    clip: {fileID: 8300000, guid: 73664b27dd4fa9543a2a12f803252d55, type: 3}
+    Volume: 1
+    Pitch: 1

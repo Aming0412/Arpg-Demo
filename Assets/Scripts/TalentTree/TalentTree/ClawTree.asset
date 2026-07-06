@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d845c81b5cd1f004780aae1a4533b447, type: 3}
+  m_Name: ClawTree
+  m_EditorClassIdentifier: 
+  allNodes:
+  - {fileID: 11400000, guid: b1afbb40af5196640a6a1f55186a26e9, type: 2}
+  - {fileID: 11400000, guid: d905551f1ec914d4484d3b2107842260, type: 2}
+  - {fileID: 11400000, guid: fa15d2d64b515cc47a88ebfbff89c59f, type: 2}
+  - {fileID: 11400000, guid: 89ef40a9d8a72be419dbfbf54f242ee8, type: 2}
+  - {fileID: 11400000, guid: bedc25787175e0b4ca9777af97ebb125, type: 2}
+  - {fileID: 11400000, guid: f4a6f957ba1db214bbac2c728021ec0b, type: 2}
+  - {fileID: 11400000, guid: f8e822a4e9c9e79479e6792ddeaf6370, type: 2}
+  - {fileID: 11400000, guid: 82a03435c204fe24bb0e1f06288e1811, type: 2}
+  - {fileID: 11400000, guid: 4ef59dea9be997b459de3ec0fdaeb0d8, type: 2}
+  - {fileID: 11400000, guid: b2f0b034484bb114bad1313673f06a96, type: 2}
+  - {fileID: 11400000, guid: e47b178e9ca126542a634dd5467f7a46, type: 2}
+  - {fileID: 11400000, guid: bca427b5dd4efc1458f58aa98212b6be, type: 2}
+  - {fileID: 11400000, guid: c601f37059e6545428a0c7b426601e8b, type: 2}

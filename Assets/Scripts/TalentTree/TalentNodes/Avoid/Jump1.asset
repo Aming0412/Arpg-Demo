@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: Jump1
+  m_EditorClassIdentifier: 
+  talentName: "\u8E6C\u8DF31"
+  description: "\u5728\u654C\u4EBA\u5F3A\u529B\u653B\u51FB\u7684\u524D\u671D\u7740\u654C\u4EBA\u6309\u4E0B\u201C\u95EA\u907F\u201D\u952E\u53EF\u4EE5\u8FDB\u884C\u8E6C\u8DF3"
+  requiredNodes: []
+  motionsToUnlock:
+  - {fileID: 11400000, guid: 35bab72e9a0df714cbbc6148221a5bcd, type: 2}
+  unlocked: 0
+  isBaseTalent: 0

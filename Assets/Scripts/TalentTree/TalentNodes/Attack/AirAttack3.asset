@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: AirAttack3
+  m_EditorClassIdentifier: 
+  talentName: "\u7A7A\u4E2D\u519B\u5200\u653B\u51FB3"
+  description: 
+  requiredNodes:
+  - {fileID: 11400000, guid: 9128b4752a76ae64a832c3f89511d3bb, type: 2}
+  motionsToUnlock: []
+  unlocked: 0
+  isBaseTalent: 0

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d845c81b5cd1f004780aae1a4533b447, type: 3}
+  m_Name: ParryTree
+  m_EditorClassIdentifier: 
+  allNodes:
+  - {fileID: 11400000, guid: 9c1a4f99d15f1124dad9fa0cebbe8c1a, type: 2}
+  - {fileID: 11400000, guid: 16076055147034a4bba2aa6b13d2b37f, type: 2}
+  - {fileID: 11400000, guid: 89f47002bcf0b1142bcbeddc617db145, type: 2}
+  - {fileID: 11400000, guid: e13cd1fc8dad3e341ad1f75cb5052725, type: 2}
+  - {fileID: 11400000, guid: 846c94ba6be79234790f79fd36464fa0, type: 2}
+  - {fileID: 11400000, guid: eacfda56a478f9445a4e8f8c383430a2, type: 2}
+  - {fileID: 11400000, guid: 48a049f2cdcb01140b743f0af00fa268, type: 2}
+  - {fileID: 11400000, guid: 8117967f77bd3b744b394c8ded0dc453, type: 2}
+  - {fileID: 11400000, guid: d3355e04f6895ff4e98dfde2f2c2e37f, type: 2}
+  - {fileID: 11400000, guid: c5c7f4f8a41d7f44bb491f981d679ba2, type: 2}

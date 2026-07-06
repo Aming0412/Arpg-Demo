@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b23f08d2ae4cba14087c1ed36193d82b, type: 3}
+  m_Name: Varg
+  m_EditorClassIdentifier: 
+  mBehaviorSource:
+    behaviorName: Behavior
+    behaviorDescription: 
+    mTaskData:
+      types: []
+      parentIndex: 
+      startIndex: 
+      variableStartIndex: 
+      JSONSerialization: '{"EntryTask":{"Type":"BehaviorDesigner.Runtime.Tasks.EntryTask","NodeData":{"Offset":"(535.9348,44.9343262)"},"ID":0,"Name":"Entry","Instant":true},"RootTask":{"Type":"BehaviorDesigner.Runtime.Tasks.Repeater","NodeData":{"Offset":"(2.83831215,180.928436)"},"ID":1,"Name":"Repeater","Instant":true,"SharedIntcount":{"Type":"BehaviorDesigner.Runtime.SharedInt","Name":null,"Int32mValue":0},"SharedBoolrepeatForever":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":true},"SharedBoolendOnFailure":{"Type":"BehaviorDesigner.Runtime.SharedBool","Name":null,"BooleanmValue":false},"Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Selector","NodeData":{"Offset":"(-36.9894638,156.299255)"},"ID":2,"Name":"Selector","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-770.50885,114.3147)"},"ID":3,"Name":"Avoid","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-202.886765,208.002213)"},"ID":4,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":0,"SingledistMax":1,"BooleandebugLog":true},{"Type":"ChangeMotion","NodeData":{"Offset":"(63.56897,222.12944)"},"ID":5,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":0,"Booleanforce":false,"BooleandebugLog":true}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(-304.6881,132.466064)"},"ID":6,"Name":"Attack","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-130,240)"},"ID":7,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":1,"SingledistMax":4,"BooleandebugLog":true},{"Type":"ChangeRandomMotion","NodeData":{"Offset":"(90,250)"},"ID":8,"Name":"Change
+        Random Motion","Instant":true,"List`1motions":[1,2,3,4],"SingleattackCooldown":8}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(138.785339,141.839951)"},"ID":9,"Name":"Attack","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-142.398071,254.934448)"},"ID":10,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":1,"SingledistMax":4,"BooleandebugLog":true},{"Type":"ChangeRandomMotion","NodeData":{"Offset":"(55.37974,264.934448)"},"ID":11,"Name":"Change
+        Random Motion","Instant":true,"List`1motions":[5,6,7,8,9],"SingleattackCooldown":1}]},{"Type":"BehaviorDesigner.Runtime.Tasks.Sequence","NodeData":{"Offset":"(448.297424,130.4969)"},"ID":12,"Name":"Sequence","Instant":true,"AbortTypeabortType":"None","Children":[{"Type":"CheckDistanceFromPlayer","NodeData":{"Offset":"(-39.20638,173.492157)"},"ID":13,"Name":"Check
+        Distance From Player","Instant":true,"SingledistMin":4,"SingledistMax":15,"BooleandebugLog":true},{"Type":"ChangeMotion","NodeData":{"Offset":"(125.55555,154.444489)"},"ID":14,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":10,"Booleanforce":false,"BooleandebugLog":true}]},{"Type":"ChangeMotion","NodeData":{"Offset":"(584.7681,-122.224335)"},"ID":15,"Name":"Change
+        Motion","Instant":true,"MotionStatemotion":11,"Booleanforce":false,"BooleandebugLog":true}]}]}}'
+      fieldSerializationData:
+        typeName: []
+        fieldNameHash: 
+        startIndex: 
+        dataPosition: 
+        unityObjects:
+        - {fileID: 11400000, guid: dd97e33bc966d4e4881657d222361cfa, type: 2}
+        - {fileID: 11400000, guid: d9294261199ad3942bc272079eb893fb, type: 2}
+        - {fileID: 11400000, guid: 7f7c449470b61ad4a8422004eb0ffaf6, type: 2}
+        - {fileID: 11400000, guid: 0ec815533a793dd48a3dc0250322d3a1, type: 2}
+        - {fileID: 11400000, guid: b896309d3b63166439c221ae5885ba2d, type: 2}
+        - {fileID: 11400000, guid: ba7f9d565bb36e84ebf2f7ffd7943f1d, type: 2}
+        - {fileID: 11400000, guid: fa2d98e278bc0f24e90e18eda3bee4d0, type: 2}
+        - {fileID: 11400000, guid: 8c879b2d13312dc4fb1ab3b2c59d3323, type: 2}
+        - {fileID: 11400000, guid: 3025729f4b010e440b80da1e9a8512a6, type: 2}
+        - {fileID: 11400000, guid: 25daf971f8610dc4ea86643c75dced8c, type: 2}
+        - {fileID: 11400000, guid: ef306fe4390be2f4e9bfffd74614ab24, type: 2}
+        - {fileID: 11400000, guid: 24f119348b949dd4ba4f7322697e6b0f, type: 2}
+        byteData: 
+        byteDataArray: 
+      Version: 1.7.11

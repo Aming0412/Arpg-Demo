@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: ShortAvoid1
+  m_EditorClassIdentifier: 
+  talentName: "\u77ED\u4FC3\u95EA\u907F1"
+  description: "\u73A9\u5BB6\u53EF\u4EE5\u8FDB\u884C\u4E8C\u6B21\u95EA\u907F"
+  requiredNodes:
+  - {fileID: 11400000, guid: 2759eb0bb8492d74281863ce6f34cb71, type: 2}
+  motionsToUnlock:
+  - {fileID: 11400000, guid: fe1135b7300039e4f842145e47586aa8, type: 2}
+  - {fileID: 11400000, guid: be85f753daa375e4597f23ffad8d844c, type: 2}
+  - {fileID: 11400000, guid: 34f665a49815a464fa6465c80cc0588f, type: 2}
+  - {fileID: 11400000, guid: 8a40a90ff48ca6844a9c561f4ee258e9, type: 2}
+  unlocked: 0
+  isBaseTalent: 0

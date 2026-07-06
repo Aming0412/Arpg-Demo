@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d845c81b5cd1f004780aae1a4533b447, type: 3}
+  m_Name: AttackTree
+  m_EditorClassIdentifier: 
+  allNodes:
+  - {fileID: 11400000, guid: 974235e7ff7d40a49a7c2329c859b6db, type: 2}
+  - {fileID: 11400000, guid: ddc4bbf832af94b488629a5d4bf49d57, type: 2}
+  - {fileID: 11400000, guid: b11163c27a4b3984fbfefa9c98596557, type: 2}
+  - {fileID: 11400000, guid: a818df838ba39be45a9ab1689223bbcd, type: 2}
+  - {fileID: 11400000, guid: 617f95d7478cb3042ad1ab280500713b, type: 2}
+  - {fileID: 11400000, guid: 54b23a56244f5bb47b02594f0fa9eccd, type: 2}
+  - {fileID: 11400000, guid: d976ccbfe0bb33043892dfc6980d4881, type: 2}
+  - {fileID: 11400000, guid: 9128b4752a76ae64a832c3f89511d3bb, type: 2}
+  - {fileID: 11400000, guid: a14b0bc64969273438f2c10475112238, type: 2}
+  - {fileID: 11400000, guid: cf82df0a55c35364299fbab809e0eed1, type: 2}
+  - {fileID: 11400000, guid: 56908d41921b0b947ab6ed72c52a15bc, type: 2}
+  - {fileID: 11400000, guid: 644c8e671cc0029468cdf426fc633620, type: 2}
+  - {fileID: 11400000, guid: b90c326b9b615b04e83f96dc985de28a, type: 2}

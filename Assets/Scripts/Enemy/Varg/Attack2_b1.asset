@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23ac8ddec150c004cb1370150f4e02cf, type: 3}
+  m_Name: Attack2_b1
+  m_EditorClassIdentifier: 
+  animBool: 
+  motionType: 0
+  endTime: 0.99
+  fadeTime: 0.1
+  comboEndTime: 0.5
+  parryEndTime: 0.5
+  priority: 0
+  stopSelf: 0
+  fullProcess: 0
+  keepLookPlayer: 0
+  keepLookEnemy: 0
+  effectSettings: []
+  atkBoxSettings: []
+  soundSettings: []

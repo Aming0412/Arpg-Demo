@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: AvoidStab1
+  m_EditorClassIdentifier: 
+  talentName: "\u95EA\u907F\u523A\u51FB1"
+  description: "\u95EA\u907F\u540E\u653B\u51FB\u53D8\u6210\u523A\u51FB\uFF0C\u4E14\u653B\u51FB\u540E\u4ECE\u7B2C\u4E8C\u6BB5\u653B\u51FB\u5F00\u59CB\uFF0C\u7ED9\u654C\u4EBA\u9020\u6210\u8F83\u5C0F\u786C\u76F4"
+  requiredNodes:
+  - {fileID: 11400000, guid: ddc4bbf832af94b488629a5d4bf49d57, type: 2}
+  motionsToUnlock:
+  - {fileID: 11400000, guid: 903927513c1b92c4dace3734b324effc, type: 2}
+  unlocked: 0
+  isBaseTalent: 0

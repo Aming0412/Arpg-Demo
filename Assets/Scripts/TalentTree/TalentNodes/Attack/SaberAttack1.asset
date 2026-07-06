@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: SaberAttack1
+  m_EditorClassIdentifier: 
+  talentName: "\u519B\u5200\u653B\u51FB1"
+  description: "\u519B\u5200\u8FDB\u9636\uFF0C\u6700\u5927\u8FDE\u51FB\u6B21\u65705\u6B21\u3002"
+  requiredNodes:
+  - {fileID: 11400000, guid: 974235e7ff7d40a49a7c2329c859b6db, type: 2}
+  motionsToUnlock:
+  - {fileID: 11400000, guid: 39a4e8e41f44ec045b6c6c747907a0b7, type: 2}
+  - {fileID: 11400000, guid: dc6b82e0559f6c94fb675c55892424af, type: 2}
+  unlocked: 1
+  isBaseTalent: 0

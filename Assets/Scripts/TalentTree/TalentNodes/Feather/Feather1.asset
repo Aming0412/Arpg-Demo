@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 372d865e38b684c48859f12925b97bb2, type: 3}
+  m_Name: Feather1
+  m_EditorClassIdentifier: 
+  talentName: "\u7FBD\u6BDB1"
+  description: "\u7FBD\u6BDB\u653B\u51FB\u53EF\u4EE5\u6253\u65AD\u654C\u4EBA\u7279\u5B9A\u62DB\u5F0F"
+  requiredNodes: []
+  motionsToUnlock:
+  - {fileID: 11400000, guid: 1d1bf51339818a648a4c2585bf9abac8, type: 2}
+  unlocked: 1
+  isBaseTalent: 1
