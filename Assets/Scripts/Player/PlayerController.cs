@@ -809,7 +809,7 @@ public class PlayerController : MonoBehaviour
 
     private void TryEnterChargeClaw()
     {
-        if (IsLAttacking()) return;   // 左键剑击
+        if (IsLAttacking()) return;   
         if (IsHAttacking()) return;
         if (!ClawAttackHeld || isChargingClaw) return;
         if (Time.time - ClawAttackPressTime < chargeHoldThreshold) return;
